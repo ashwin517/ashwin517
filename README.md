@@ -1,16 +1,25 @@
-## Hi there 👋
+# Aswin Chandrasekar
 
-<!--
-**ashwin517/ashwin517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD researcher and engineer specializing in scientific machine learning, process systems engineering, optimization, and AI for dynamic systems.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Scientific Machine Learning
+* Time-Series Modelling
+* Hybrid AI Systems
+* Physics-Informed Neural Networks
+* Optimization & Control
+* Industrial AI Systems
+
+## Technical Areas
+
+Python • PyTorch • Neural ODEs • PINNs • CNNs • RNNs • Optimization • Process Modelling • Control Theory
+
+## Publications
+
+* 8+ peer-reviewed publications in process systems engineering and machine learning
+* Presented at AIChE, ACC, ADCHEM, ESCAPE, and CSChE
+
+## Current Focus
+
+Building deployable AI systems for industrial and scientific applications.
